@@ -17,14 +17,16 @@ Claude, ChatGPT/Codex, Gemini o un modelo abierto. Lo que vale vive en archivos 
 | 1. Entender | Entrevista hasta que el pedido sea un buen plan | skill **ask** |
 | 2. Revisar el plan | Que un modelo más fuerte lo critique antes de escribir código | agente **revisor-de-plan** |
 | 3. Construir | Cada historia con la prueba que la demuestra, escrita primero | skill **progress** |
-| 4. Verificar | Que otro compruebe con evidencia, no con lo que dice la sesión | agente **verificador-de-cierre** |
-| 5. Cerrar | Handoff para la siguiente sesión y retro de errores | skill **cierre-de-sesion** |
+| 4. Probar | Que la IA use lo que hizo y enseñe qué salió, antes de decir «ya quedó» | skill **ya-quedo** |
+| 5. Verificar | En lo grande, que otro compruebe con evidencia, no con lo que dice la sesión | agente **verificador-de-cierre** |
+| 6. Cerrar | Handoff para la siguiente sesión y retro de errores | skill **cierre-de-sesion** |
 
 ## Cuánto ciclo usar
 
 No todo necesita el ciclo completo:
 - **Un ajuste chico** (un typo, un bug de una línea): directo, con su prueba.
-- **Un feature:** ask → progress → cierre.
+- **Una página, una presentación o unas cuentas:** ask → ya-quedo.
+- **Un feature:** ask → progress → ya-quedo → cierre.
 - **Algo grande, de varias sesiones o sin supervisión:** el ciclo completo, con los dos agentes.
 
 ## Tres reglas que el ciclo protege

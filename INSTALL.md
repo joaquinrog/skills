@@ -17,6 +17,13 @@ claude plugin marketplace add joaquinrog/skills
 claude plugin install skills@joaquinrog
 ```
 
+Si contesta que ya estaba instalado, actualízalo; si no, las skills nuevas no llegan:
+
+```bash
+claude plugin marketplace update joaquinrog
+claude plugin update skills@joaquinrog
+```
+
 **Cualquier otro agente** (Codex, Gemini CLI, OpenCode, Cursor, Copilot, Windsurf, Amp, Hermes…):
 
 ```bash
@@ -25,7 +32,20 @@ npx -y skills@latest add joaquinrog/skills --skill '*' -a <tu-agente> -g -y
 
 Cambia `<tu-agente>` por tu nombre en el instalador (`codex`, `gemini-cli`, `opencode`, `cursor`,
 `github-copilot`…). Si no sabes el nombre exacto, corre `npx -y skills@latest add --help` y búscalo.
-`-g` las instala para todos los proyectos de la persona; quítalo si pidió solo este proyecto.
+`-g` las instala para todos los proyectos de la persona; quítalo si pidió solo este proyecto. Si ya
+tenía el kit, el mismo comando lo actualiza.
+
+**Si eres Codex 0.176 o más nuevo** (`codex --version`), ya no ves para qué sirve cada skill, solo su
+nombre, y casi no las usas por tu cuenta. En el paso 6 dile a la persona que las llame ella: `$ask` o
+`$ya-quedo` al principio del mensaje, o `/ask` y `/ya-quedo` si usa T3 Code. Con eso basta.
+
+Solo si te pide que las uses sin que las llame, agrega esto a `~/.codex/config.toml`. Avísale que vale
+para todas sus skills, no solo para las de este kit. Si ya existe `[features]`, no repitas el encabezado:
+
+```toml
+[features]
+omit_skill_descriptions = false
+```
 
 ## 3. Los dos agentes revisores (fuera de Claude Code)
 
@@ -70,8 +90,8 @@ que no las quiere.
 
 ## 6. Comprueba y cuéntale
 
-1. Lista tus skills y confirma que aparecen `usando-el-kit`, `ask`, `progress`, `cierre-de-sesion`,
-   `find-skills` y `skill-creator`.
+1. Lista tus skills y confirma que aparecen `usando-el-kit`, `ask`, `ya-quedo`, `progress`,
+   `cierre-de-sesion`, `find-skills` y `skill-creator`.
 2. Dile a la persona, en una o dos líneas, qué quedó instalado y dónde.
 3. Si hace falta reiniciar la sesión para que las vea, díselo.
 4. Sugiere el primer paso: *"Pídeme que planee algo y te entrevisto con `ask`"*.

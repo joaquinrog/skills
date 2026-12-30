@@ -59,9 +59,11 @@ cada una con una opción recomendada. Distingue proyecto nuevo, feature y pivote
 en `.md` con diagramas Mermaid.
 
 **2. "Ya quedó"… y no quedó.** El agente dice que terminó y nadie lo comprobó.
-→ [`progress`](skills/progress/SKILL.md) guarda en `progress.json` cada historia con el comando que
-la prueba. `passes` solo lo escribe el script al correrlo, nunca un agente a mano. Una prueba
-saltada no cuenta.
+→ [`ya-quedo`](skills/ya-quedo/SKILL.md) hace que use lo que hizo como lo vas a usar tú, y que te
+enseñe qué salió antes de decirlo. Sirve para lo que se abre, se ve, se mueve o calcula.
+→ [`progress`](skills/progress/SKILL.md) es para proyectos con pruebas automáticas: guarda en
+`progress.json` cada historia con el comando que la prueba. `passes` solo lo escribe el script al
+correrlo, nunca un agente a mano. Una prueba saltada no cuenta.
 
 **3. Mañana nadie se acuerda.** La sesión se acabó y el contexto se perdió.
 → [`cierre-de-sesion`](skills/cierre-de-sesion/SKILL.md) reescribe el `HANDOFF.md`, corre
@@ -120,6 +122,7 @@ Code, or `npx skills@latest add joaquinrog/skills` anywhere else.
 | Skill | Fixes |
 |---|---|
 | `ask` | The agent didn't do what you wanted: it interviews you first |
+| `ya-quedo` | "Done" that nobody opened: it uses the result the way you will and shows what came out |
 | `progress` | "Done" that isn't: only a script writes `passes` |
 | `cierre-de-sesion` | Lost context: rewrites `HANDOFF.md` for the next session |
 | `revisor-de-plan`, `verificador-de-cierre` | Authors miss their own bugs: run on your strongest model |
