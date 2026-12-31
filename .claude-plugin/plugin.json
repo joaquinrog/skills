@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Kit de trabajo con IA de Joaquín Rosales: entrevistar antes de planear, revisar el plan, probar lo que funciona y cerrar cada sesión con un handoff. / Joaquín's AI work kit.",
   "author": { "name": "Joaquín Rosales", "url": "https://github.com/joaquinrog" },
   "homepage": "https://github.com/joaquinrog/skills",
