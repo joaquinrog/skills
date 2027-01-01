@@ -91,7 +91,7 @@ que no las quiere.
 ## 6. Comprueba y cuéntale
 
 1. Lista tus skills y confirma que aparecen `usando-el-kit`, `ask`, `ya-quedo`, `progress`,
-   `cierre-de-sesion`, `agents-wrapped`, `find-skills` y `skill-creator`.
+   `cierre-de-sesion`, `find-skills` y `skill-creator`.
 2. Dile a la persona, en una o dos líneas, qué quedó instalado y dónde.
 3. Si hace falta reiniciar la sesión para que las vea, díselo.
 4. Sugiere el primer paso: *"Pídeme que planee algo y te entrevisto con `ask`"*.

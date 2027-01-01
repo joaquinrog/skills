@@ -75,17 +75,6 @@ archivo.
 plan antes del código, y [`verificador-de-cierre`](agents/verificador-de-cierre.md) comprueba con
 evidencia (pruebas, diff, `progress.json`) que lo pedido sí quedó.
 
-**Y una por gusto.** Tu año con la IA, tipo Spotify Wrapped.
-→ [`agents-wrapped`](skills/agents-wrapped/SKILL.md) lee lo que Claude Code, Codex y OpenCode ya
-guardaron en tu compu: mensajes, horas, «gracias» contra groserías y cuántas veces te dijeron «ya
-quedó». Se cuenta en tu compu. [Guía paso a paso](https://joaq.mx/ia/wrapped/). Hecha a partir de
-[claude-wrapped](https://github.com/nateherkai/claude-wrapped), de Nate Herk (MIT).
-
-<p align="center">
-  <a href="skills/agents-wrapped/"><img src="assets/agents-wrapped/laminas.jpg" width="100%" alt="agents-wrapped: cinco láminas con números inventados"></a>
-</p>
-<p align="center"><sub>Los números de esta imagen son inventados.</sub></p>
-
 **¿Por dónde empiezo?** → [`usando-el-kit`](skills/usando-el-kit/SKILL.md) explica el ciclo y qué
 toca en cada paso.
 
@@ -136,7 +125,6 @@ Code, or `npx skills@latest add joaquinrog/skills` anywhere else.
 | `ya-quedo` | "Done" that nobody opened: it uses the result the way you will and shows what came out |
 | `progress` | "Done" that isn't: only a script writes `passes` |
 | `cierre-de-sesion` | Lost context: rewrites `HANDOFF.md` for the next session |
-| `agents-wrapped` | Just for fun: your year with your AI agents, Spotify Wrapped style, counted on your computer |
 | `revisor-de-plan`, `verificador-de-cierre` | Authors miss their own bugs: run on your strongest model |
 
 </details>
